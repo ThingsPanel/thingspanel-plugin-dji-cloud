@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/dji-cloud
+module github.com/ThingsPanel/thingspanel-plugin-dji-cloud
 
 go 1.22
 
