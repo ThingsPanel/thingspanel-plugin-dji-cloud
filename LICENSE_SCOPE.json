@@ -1,0 +1,70 @@
+{
+  "first_party_license": "Apache-2.0",
+  "official_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "first_party_files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "61f727586573606c417604e0821906b342e1dc9e50292cbd68bd87fe28386c0e"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "df50380d84c836f26d433cf6fbc2da82aa476de762fb5e950ed0372bef1059a9"
+    },
+    {
+      "path": "cmd/labsim/main.go",
+      "sha256": "c533284cc76b4222e8b25b4f0b5a82e8774d83c6b93e0909197aec1e2e504bae"
+    },
+    {
+      "path": "device-connector.yaml",
+      "sha256": "bd5ee11956743405ccf6b550709a66df16e485d1d24e4ee4ecf52444504eebcb"
+    },
+    {
+      "path": "driver.go",
+      "sha256": "6813885d0108dad31386a2f5ef878b102e21b787efe0fa037e6eb6322d25d3c6"
+    },
+    {
+      "path": "driver_test.go",
+      "sha256": "f7cd3db1d098f962e4fb397d6185e2295d34e004b8f2808633dae65952a9721f"
+    },
+    {
+      "path": "forms.go",
+      "sha256": "63f38ed0f0707df30e27ba75f4386d54a28b6484763b0c8c22f11ec68cb38e21"
+    },
+    {
+      "path": "go.mod",
+      "sha256": "7634d5d7729bc4085a3d64c533bc8229f30ff6be66b499b726dc43e64a5a759d"
+    },
+    {
+      "path": "go.sum",
+      "sha256": "6e1c3b289af20db440f2432a1f7a5c3445b4d1a738901e78bd2e35d8650433d7"
+    },
+    {
+      "path": "main.go",
+      "sha256": "1e41addf2ed93210468ead1bca2ecc21aa91193581ee07d2be24cc70ede9a677"
+    },
+    {
+      "path": "plugin-catalog-entry.example.json",
+      "sha256": "8796df2a3f24d6bd9ff1a801808b0e3ce221c9ef4f64c831a1de3e7826747ed7"
+    },
+    {
+      "path": "reconcile.go",
+      "sha256": "6f81cb5fd89ace8c2fdccfd37ffd5c591853981fa26053f7ae0cc1db796a5843"
+    },
+    {
+      "path": "runtime.go",
+      "sha256": "3d9da42e6049436da636f5ab4f12139fa6e8bf250b5b1daca098be40c5fcd5a4"
+    },
+    {
+      "path": "runtime_test.go",
+      "sha256": "05f501e41ec79f0ff3b135de9cb497c437fd6511bc401e48da29cc0903138ce0"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "689cc5bca214bb2507802dc846eb098308d346ebfe5b694ac3c9493396aebe0f"
+    }
+  ],
+  "third_party_terms": "Preserved in original license/NOTICE files; schemas/models/generated bindings keep their original license",
+  "sdk": "Maintainer confirmed ThingsPanel ownership and Apache-2.0 decision; pinned v1.1.0 archive metadata is not rewritten",
+  "source_baseline": "432df3714ec7e8718b458be5a1629ce65c58633a",
+  "source_path": "connectors/dji-cloud"
+}
